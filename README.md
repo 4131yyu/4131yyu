@@ -12,8 +12,8 @@ I'm a **Bachelor of Computer Science** student at **Bumigora University**, Matar
 - 🔐 Career goal: **Penetration Tester** (working toward CCNA & security certs)
 - 🐧 Daily driver: **Arch Linux** (GNOME + Hyprland) — because I like to understand how things work
 - 🏆 **1st Place — Provincial LKS Mobile Robotics** (Vocational High School)
-- 🌱 Active in **Programming Community (PC)** — PSDM Division
-- 💡 Currently exploring: Network security, Linux internals, and Web development
+- 🌱 Active in **Programming Community (PC)** — Achievement Division
+- 💡 Currently exploring: Network security, Linux internals, and Web/Mobile/Software development
 
 ---
 

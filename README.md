@@ -109,11 +109,15 @@ A mobile to-do list and course planner that helps students record, prioritize, a
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
+
+![Followers](https://img.shields.io/github/followers/4131yyu?style=for-the-badge&logo=github&label=Followers&color=181717)
+![MindPlan Stars](https://img.shields.io/github/stars/4131yyu/MindPlan?style=for-the-badge&logo=github&label=MindPlan%20Stars&color=FFCA28)
+![MindPlan Last Commit](https://img.shields.io/github/last-commit/4131yyu/MindPlan?style=for-the-badge&logo=git&label=MindPlan%20Last%20Commit&color=02569B)
+![Toko Kelontong Last Commit](https://img.shields.io/github/last-commit/4131yyu/si-toko-kelontong?style=for-the-badge&logo=git&label=Toko%20Kelontong%20Last%20Commit&color=777BB4)
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=4131yyu&show_icons=true&theme=default&hide_border=true&count_private=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=4131yyu&layout=compact&theme=default&hide_border=true" height="150" />
+  <img src="https://github.com/4131yyu.png?size=100" width="100" alt="4131yyu" />
 </p>
 
 ---

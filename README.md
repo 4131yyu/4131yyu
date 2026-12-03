@@ -23,23 +23,36 @@ I'm a **Bachelor of Computer Science** student at **Bumigora University**, Matar
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 ### Frameworks & Libraries
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
 ![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+
+### Backend, Cloud & Deployment
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Cloud Firestore](https://img.shields.io/badge/Cloud_Firestore-FF6F00?style=flat-square&logo=firebase&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
 
 ### Tools & Environment
 ![Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=arch-linux&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 
 ### Networking & Security (Learning)
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
@@ -59,35 +72,31 @@ A full-featured web-based information system for small grocery stores — coveri
 **Role:** Fullstack Contributor (team of 4)
 **Highlights:** MVC architecture · Role-based access (admin/cashier) · Auto-calculation with jQuery · PDF report generation · Debugging & compatibility fixes (PHP 8.x on CI3)
 
----
-
-### 🧵 Tenun Bumi Sasak — E-Commerce UMKM
-> Web competition project (WCC 2026) — traditional Lombok weaving e-commerce
-
-A modern e-commerce landing page for a local Lombok traditional weaving UMKM, featuring a WhatsApp-integrated order form and interactive booking experience.
-
-**Stack:** `React` `Tailwind CSS` `Vite`
-**Highlights:** Responsive UI · Star rating component · WhatsApp deep-link order flow · FTP deployment
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github)](https://github.com/4131yyu/si-toko-kelontong)
 
 ---
 
-### 🏍️ Bengkel Servis Motor — Sparepart System (Analysis)
-> Software engineering group project — motorcycle repair shop system analysis
+### 🏔️ Seven Summit Rinjani
+> Promotional website for a seven-mountain outdoor adventure concept in the Rinjani region
 
-Full system analysis and UML modelling for a spare parts management system at a motorcycle repair shop.
+A frontend-only promotional website that introduces seven mountain destinations through an interactive experience — destination gallery, video previews, an interactive mascot, and a fully simulated booking and checkout flow.
 
-**Deliverables:** Class Diagram · Use Case Diagram · Activity Diagram · Sequence Diagram · DFD (Level 3)
-**Role:** UML/Modelling Lead
+**Stack:** `React` `TypeScript` `Vite` `Tailwind CSS` `React Router` `Rive` `Netlify`
+**Highlights:** Landing page & demo login · Seven-destination gallery · Destination detail pages with video previews · Interactive Rive mascot · Simulated booking, checkout & payment success
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://seven-summit-sembalun.netlify.app)
 
 ---
 
-### 🔢 Gerbang Logika Simulator
-> Boolean algebra & logic gate simulator — Discrete Mathematics coursework
+### 📋 MindPlan
+> Student task manager & academic planner — Flutter mobile app
 
-Interactive Python CLI that simulates all 7 logic gates (AND, OR, NOT, NAND, NOR, XOR, XNOR) with color-coded truth table output.
+A mobile to-do list and course planner that helps students record, prioritize, and finish assignments with structured deadlines — with cloud sync, reminders, calendar view, and progress statistics.
 
-**Stack:** `Python`
-**Highlights:** Interactive menu · Color-coded terminal output · SOP method demonstration
+**Stack:** `Flutter` `Dart` `Firebase Auth` `Cloud Firestore`
+**Highlights:** Email/Password & Google Sign-In · Local-first architecture with real-time per-user cloud sync · Sub-tasks, categories & priorities · Calendar view & progress statistics · Deadline reminders · Photo attachments with auto-compression · Dark mode & swipe gestures · Per-user data isolation with UID-based Firestore security rules
+
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github)](https://github.com/4131yyu/MindPlan)
 
 ---
 
@@ -107,13 +116,12 @@ Interactive Python CLI that simulates all 7 logic gates (AND, OR, NOT, NAND, NOR
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=4131yyu&layout=compact&theme=default&hide_border=true" height="150" />
 </p>
 
-> Note: stats card uses the public vercel instance and may occasionally be slow to load or rate-limited — this is a known limitation of the shared service, not a broken link.
-
 ---
 
 ## 📫 Let's Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-4131yyu-181717?style=flat-square&logo=github)](https://github.com/4131yyu)
+[![Instagram](https://img.shields.io/badge/Instagram-@abiyyusalam__-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/abiyyusalam_)
 
 ---
 
